@@ -1,2 +1,2 @@
-# bonne-arrive
+# bonne-arrivee
 Website for a restaurant 
